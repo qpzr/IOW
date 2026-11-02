@@ -15,7 +15,7 @@ sed -i 's/ImmortalWrt/G-DOCK/g' package/network/config/wifi-scripts/files/lib/wi
 
 cd package
 echo 'luci-app-AdGuardHome'
-rm -rf ../feeds/luci/applications/luci-theme-adguardhome
+rm -rf ../feeds/luci/applications/luci-app-adguardhome
 git clone https://github.com/JaneCCP/luci-app-adguardhome  luci-theme-adguardhome 
 
 echo '最新argon主题'
